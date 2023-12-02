@@ -2,9 +2,7 @@
 - Id bigint (pk)
 - first name
 - last name
-- middle name
-- DOB
-- userid
+- login_name
 - mobile no
 - org id (FK)
 - password
